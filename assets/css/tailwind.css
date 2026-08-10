@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@import "tailwindcss";
+
+@theme {
+    --color-praimary: #1A2C79;
+    --color-secondary: #E80566;
+    --font-Archivo: "Archivo", sans-serif;
+}
+
+@layer {
+    .container {
+      @apply max-w-[1100px] mx-auto px-3 lg:px-5;
+    }
+}
+
+
